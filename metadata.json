@@ -1,0 +1,8 @@
+{
+  "name": "Dr. Ojas",
+  "description": "Dr. Ojas - AI Medical Consultation & Prescription Assistant",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
